@@ -9,8 +9,8 @@ const traits = [
   },
   {
     icon: Target,
-    title: 'Goal: 2026 Internship',
-    text: 'My immediate priority is securing an internship in Data Analytics, Data Science, ML, or AI by end of 2026.',
+    title: 'Goal: 2027 Internship',
+    text: 'My immediate priority is securing an internship in Data Analytics, Data Science, ML, or AI by end of 2027.',
   },
   {
     icon: Lightbulb,
@@ -61,7 +61,7 @@ export function About() {
                 <p>
                   Right now my focus is simple: <span style={{ color: 'var(--text)' }} className="font-medium">get stronger
                   at Python and SQL, understand Machine Learning deeply, and explore AI, GenAI and LLMs</span> —
-                  all while preparing to land an internship in 2026.
+                  all while preparing to land an internship in 2027.
                 </p>
                 <p>
                   I'm not here to pretend I know everything. I'm here to show that I'm learning,
