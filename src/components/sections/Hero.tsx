@@ -32,7 +32,7 @@ export function Hero() {
                 <span className="relative inline-flex h-2 w-2 rounded-full bg-emerald-500" />
               </span>
               <span style={{ color: 'var(--text-soft)' }}>
-                Open to 2026 Internships
+                Open to 2027 Internships
               </span>
             </div>
 
